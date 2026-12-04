@@ -26,6 +26,7 @@ Finds leads, writes outreach and proposals, and keeps every deal in one pipeline
 | [**Nudgewright**](https://github.com/ideatorlabs/nudgewright) | Writes one short, personal customer message from the facts you really have, within fixed guardrails, and says why. | [docs](https://ideatorlabs.github.io/nudgewright/) |
 | [**Faultbell**](https://github.com/ideatorlabs/faultbell) | One clean alert per problem when a Python service or cron job fails, in Discord, Slack, Teams, Google Chat, Telegram, PagerDuty or email, plus a server watch. | [docs](https://ideatorlabs.github.io/faultbell/) |
 | [**Leadbell**](https://github.com/ideatorlabs/leadbell) | Website lead capture with stored consent, a spam trap and rate limiting, and one card per sign-up, lead or payment in Discord, Slack or any webhook. | [repo](https://github.com/ideatorlabs/leadbell) |
+| [**Answerable**](https://github.com/ideatorlabs/answerable) | Evidence-first SEO, AEO and GEO for any website: which AI crawlers robots.txt lets in, llms.txt, structured data and answer-first pages, with every finding sourced and dated; an AI-answer test log and a daily research routine. CLI, Python library and Agent Skill. | [docs](https://ideatorlabs.github.io/answerable/) |
 
 The Python packages run on Python 3.10+, are Apache-2.0 licensed and are tested on every change. More on the [open-source page](https://ideatorlabs.github.io/open-source/).
 
