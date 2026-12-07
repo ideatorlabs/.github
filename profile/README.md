@@ -27,6 +27,7 @@ Finds leads, writes outreach and proposals, and keeps every deal in one pipeline
 | [**Faultbell**](https://github.com/ideatorlabs/faultbell) | One clean alert per problem when a Python service or cron job fails, in Discord, Slack, Teams, Google Chat, Telegram, PagerDuty or email, plus a server watch. | [docs](https://ideatorlabs.github.io/faultbell/) |
 | [**Leadbell**](https://github.com/ideatorlabs/leadbell) | Website lead capture with stored consent, a spam trap and rate limiting, and one card per sign-up, lead or payment in Discord, Slack or any webhook. | [repo](https://github.com/ideatorlabs/leadbell) |
 | [**Answerable**](https://github.com/ideatorlabs/answerable) | Evidence-first SEO, AEO and GEO for any website: which AI crawlers robots.txt lets in, llms.txt, structured data and answer-first pages, with every finding sourced and dated; an AI-answer test log and a daily research routine. CLI, Python library and Agent Skill. | [docs](https://ideatorlabs.github.io/answerable/) |
+| [**Design Maniac**](https://github.com/ideatorlabs/design-maniac) | A design language for people and AI agents: calm for the screens people work in, bold for the pages people look at. Six ready-made looks as design tokens, a zero-dependency design linter for accessibility misses and generic AI-made looks, and an Agent Skill. | [docs](https://ideatorlabs.github.io/design-maniac/) |
 
 The Python packages run on Python 3.10+, are Apache-2.0 licensed and are tested on every change. More on the [open-source page](https://ideatorlabs.github.io/open-source/).
 
